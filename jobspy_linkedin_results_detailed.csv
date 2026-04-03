@@ -1,0 +1,601 @@
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type
+li-4395724601,linkedin,https://www.linkedin.com/jobs/view/4395724601,,Software Developer,Los Angeles Lakers,"El Segundo, CA",,fulltime,,,,,,True,mid-senior level,Engineering and Information Technology,,,"**In order to be considered for this role, after clicking ""Apply Now"" above and being redirected, you must fully complete the application process on the follow\-up screen.**
+**Job Title:** 
+ Software Developer, Basketball Data Strategy
+   
+
+  
+
+**Department:** 
+ Basketball Data Strategy, Basketball Operations
+   
+
+  
+
+**Reports to:** 
+ Senior Software Developer \& Basketball Analyst, Basketball Data Strategy
+   
+
+  
+
+**Position Summary:** 
+ The primary responsibility of the Software Developer, Basketball Data Strategy is to create interactive tools, extract insights, and communicate results for various sub\-departments within Basketball Operations, including but not limited to front office, coaching, scouting, and training staff. The position is responsible for developing and maintaining core features within the internal basketball data strategy platform (web application) and supporting the buildout of a mobile application for players and staff. This position requires technical depth across the application stack, with a focus on building performant user\-facing features. In addition, the position requires self\-motivation to learn new skills and apply innovative techniques \& visualizations to ongoing work. The Developer will work under and alongside the Senior Developer to learn infrastructure, best practices, and departmental design language in creating new tools.
+   
+
+  
+
+**Essential Functions (Duties \& Responsibilities\*\*):**
+* Collaborate with the Senior Developer to create apps providing insights around on\-court strategy, player acquisition, asset valuation, and player development
+* Build/develop/maintain parts of the internal basketball operations website (e.g. Player Profiles, Scouting Reports)
+* Create/enhance mobile app development platform utilized by players and staff
+* Create/enhance visualization tools that turn player data into charts, graphs, and interactive tools
+* Partner with other members of the staff, including but not limited to coaching, salary cap strategy, G League, strength \& conditioning, training, scouting, and player development, to build interdepartmental needs
+* Responsibilities subject to change based on organizational needs and direction from management.
+
+
+**Education**
+* Bachelor’s degree in Computer Science or a related field, or equivalent professional experience
+
+
+**Technical Qualifications**
+* 4\+ years of professional work experience in software engineering strongly preferred
+* Mobile development – Experience building iPhone apps with Swift (strongly preferred)
+* Experience with modern front\-end frameworks (e.g. Vue, React) and related technology stacks
+* Proficiency in component\-based development, building scalable UI infrastructure, and other front\-end architecture patterns; can build UIs that are organized and scalable
+* Backend development: experience building RESTful services and implementing caching solutions like Redis
+* Experience with Git workflows, code review practices, and deployment pipelines
+* Experience working with relational database design and query optimization
+* Cloud experience: familiarity with cloud platforms (AWS preferred) for API deployment and scaling
+
+
+**Other Qualifications**
+* Deeply curious about basketball and the factors that drive organizational success in the NBA
+* Self\-starter mentality with the ability to translate questions into actionable projects
+* Excellent problem\-solving skills with the ability to balance speed, scalability, and user impact
+* Collaborative mindset and strong communication skills
+
+
+**Location:** 
+ El Segundo (offices M\-F), occasional off\-site events, Crypto.com Arena for Lakers home games when necessary
+   
+
+  
+
+**Travel:** 
+ Less than 10% of the time (league events, etc.)
+   
+
+  
+
+**Hours:** 
+ Regular office hours (9am – 5:30pm M\-F) with flexible work from home allowances within reason; must be available to work evenings, weekends, and holidays as required within reason (e.g. when team has a game)
+   
+
+  
+
+ The pay range for this role is $160,000 \- $175,000 annually. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to skill set, depth of experience and certifications. In addition to those factors, we consider the relative pay of our current employees in similar positions when making a final offer.
+   
+
+  
+
+ We are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, sexual orientation, age, disability, gender identity, marital or veteran status, or any other protected class.",Spectator Sports,https://www.linkedin.com/company/los-angeles-lakers,https://media.licdn.com/dms/image/v2/D560BAQGcN3QL1Yrcrg/company-logo_100_100/company-logo_100_100/0/1698204764027/los_angeles_lakers_logo?e=2147483647&v=beta&t=TSowDl7eB3xktVuWU3-pA-Q2nxlhm3mMGFkQKszCxm4,,,,,,,,,,,
+li-4395398926,linkedin,https://www.linkedin.com/jobs/view/4395398926,,"Junior Software Developer (Virtual, Full Time)","WealthCounsel, LLC","Jersey City, NJ",,fulltime,,,,,,True,entry level,Engineering and Information Technology,,,"WealthCounsel brings together the best \- the best drafting software and legal tools, the best educators, the best support staff, and the best collegial community \- to cultivate the growth and success of its member attorneys and their clients. We recently added another “best” to our toolbelt when we were awarded the
+ **2025 Best Place to Work in the Cloud** 
+ . The Cloud Awards is one of the longest\-running awards platforms of its kind and recognizes the latest achievements and innovations in cloud computing.
+   
+
+  
+
+ We’re committed to fostering a positive work environment that is backed up by competitive benefits (see below) and a culture of collaboration. As we continue to expand, we are seeking a motivated and driven Junior Software Developer to join our team.
+   
+
+  
+
+**Job Summary:**
+ As a Junior Software Developer at WealthCounsel, you will have the chance to collaborate closely with experienced engineers, product managers, and designers to create high\-quality software applications that meet client needs.
+   
+
+  
+
+**As a Junior Software Developer, you’ll be responsible for the following:**
+* Design, develop, and maintain modern web applications under the guidance of senior leadership.
+* Work closely with cross\-functional teams to ensure technical feasibility and a seamless user experience.
+* Troubleshoot and resolve software defects while implementing feature enhancements based on user feedback.
+* Proactively research and adopt new technologies and frameworks to meet evolving project needs.
+* Break down complex requirements and provide accurate development estimates.
+* Write clean, maintainable source code and robust unit tests aligned with technical designs.
+* Actively participate in code reviews to learn best practices and ensure high\-quality output.
+* Contribute to clear and concise technical documentation.
+
+
+**Here’s what you’ll need to be successful in this role:**
+* Bachelor’s degree in Computer Science or a related field (or equivalent professional experience).
+* 1\-2 years of experience building scalable web applications with a deep focus on TypeScript/Javascript and core web standards.
+* Solid understanding of programming logic, debugging, and client\-server architecture.
+* Familiarity with REST APIs and the principles of CI/CD.
+* A proven aptitude for learning new technologies and a proactive approach to mastering new programming languages.
+
+
+**Preferred Skills:**
+* Familiarity with Vue.js (or similar frameworks like React or Angular) and state management patterns.
+* Basic experience with AWS services (S3, Lambda, or DynamoDB).
+* Experience using Git for version control and familiarity with Bitbucket/GitHub.
+* Foundational knowledge of SQL or NoSQL databases and how to perform basic data operations.
+* Exposure to unit testing frameworks (Vitest, Jest, or Cypress).
+
+
+**Work Environment and Company Benefits:**
+ This is a virtual, full\-time position. You will work remotely from your home office, and occasional travel may be required for meetings, trade shows and training.
+   
+
+  
+
+ In addition to your competitive salary package (including base salary and performance based incentives), medical/dental/vision plan, and matching 401(k), you will also enjoy:
+   
+
+  
+
+* A generous paid time off package that includes: Paid Time Off (PTO), Holidays (including 2 Floating Holidays), Volunteer Time, Blood Donor Leave, Short Term Disability, Paid Parental Leave and more!
+* Matching donations for approved charitable organizations
+* Home internet and gym membership reimbursement
+* Many opportunities to connect with others from your home office and have fun while you work
+
+
+**Salary:**
+ The salary range listed reflects the total on target earnings for this position (base salary plus bonus).
+   
+
+  
+
+ At WealthCounsel, we are committed to cultivating a culture of inclusion and connectedness. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status.
+   
+
+  
+
+**Come work with us!**",Legal Services,https://www.linkedin.com/company/wealthcounsel-llc,https://media.licdn.com/dms/image/v2/D560BAQGDejegUljK4g/company-logo_100_100/company-logo_100_100/0/1692726251018/wealthcounsel_llc_logo?e=2147483647&v=beta&t=h_oUkQeL1Zg3cDvVsZaW6DudXJZMg9VBEoxrFACVv4M,,,,,,,,,,,
+li-4362144450,linkedin,https://www.linkedin.com/jobs/view/4362144450,,Junior Software Engineer,hackajob,,,fulltime,,,,,,False,internship,Engineering and Information Technology,,,"***hackajob** 
+ is collaborating with
+ **mThree** 
+ to connect them with exceptional professionals for this role.*
+**Locations:** 
+ United States \- we are looking for candidates who are flexible to working onsite in multiple locations across the United States.
+   
+
+  
+
+**Salary:** 
+ $48,000 \- $63,000 USD
+   
+
+  
+
+**Want to start your career as a Java Developer?**
+ In\-depth graduate training, ongoing support, opportunities at leading global employers – the Alumni graduate program gives you everything you need. (And don’t worry, there’s no training bond. No exit fees, no hidden catches).
+   
+
+  
+
+ Here at mthree, we pair great graduates with brilliant global businesses. Our clients include tier one investment banks and other organizations across a range of industries, from insurance to healthcare to travel.
+   
+
+  
+
+ As part of the mthree Alumni program, mthree has an exciting and exclusive partnership with Columbia Univ. School of Engineering. All mthree Alumni are eligible to receive two Executive Education certificates from Columbia Engineering as part of their Academy and industry placement experience at no cost. Further, all participating Alumni will have access to the Columbia Engineering network and ongoing training.
+   
+
+  
+
+**What You’ll Do**
+ As a software developer with mthree, you’ll build complex applications in a global team environment.
+   
+
+  
+
+ You’ll love seeing the impact you make when code you’ve written launches to the people who need it. If you stay on the lookout for new ways to get better results through software development, you’ll become an asset to your team.
+   
+
+  
+
+**How The Alumni Program Works**
+* Apply via this job advert.
+* Complete our assessment process.
+* Get trained at mthree Academy in an online class for 4\-8 weeks with other graduates. Focusing on Java, or other languages depending on which coding languages our clients are looking for at the time.
+* Join a mthree client for 12\-24 months while receiving support and salary increases every 9 months.
+* The vast majority then convert to permanent employees with the client at the end of the program.
+
+
+**What You’ll Learn At The Mthree Academy**
+* How to design, develop, and test a full\-stack application.
+* How to demonstrate professionalism, including communication skills and personal interactions.
+* How to explain industry concepts at a high level.
+* An understanding of monitoring, supporting, and troubleshooting, and how it ties into good development processes.
+
+
+**What You'll Need**
+* Bachelor's degree in computer science or a related major
+* A GPA of 2\.7 or higher. We look for potential, not prestige, but it’s important that you enjoy pushing yourself to pick up new ideas.
+* Experience with OOP (object\-oriented programming).
+* Solid knowledge of software engineering principles (data structures, OOP, design patterns, multithreading).
+* Skills in troubleshooting and debugging.
+* Knowledge of database concepts (SQL, stored procs, schema design).
+* An understanding of the formal SDLC (software development lifecycle).
+* An understanding of test\-driven development.
+* The right to work without needing visa sponsorship.
+
+
+**What You'll Get**
+* In\-depth, interactive training in small classes with graduates like you. Our training is created and delivered by industry experts who know your field inside out.
+* A generous graduate salary.
+* An annual pay rise to reflect your progress.
+* A flexible benefits package.
+* Ongoing training and support.
+* Valuable industry experience. Ultimately, a foot in the door to build your career in an in\-demand niche.
+
+
+**How To Apply**
+* Apply via the form below and tell us a bit about you.
+* Complete the online assessment (we’ll send you a link by email).
+* Complete the interviews with our friendly talent team over phone and video.
+* Lastly, you’ll interview with one or more of our clients.
+
+
+ So you don’t miss out on your dream job, we encourage you to be open to relocating.
+   
+
+  
+
+**At mthree, our values support courageous teammates, needle movers, and learning champions all while striving to support the health and well\-being of all employees.  We take great pride in celebrating the diversity of each individual who contributes to making mthree the company it is today and will be in the future. We value diversity both within mthree and with our partner companies, and we're proud to provide an environment where all our colleagues can flourish. That means promoting a strong culture of equality but, most importantly, inclusion**
+**We are committed to fair, transparent pay, and we strive to provide competitive compensation in addition to a comprehensive benefits package.  The base pay rate for this position is $48,000\- $63,000 USD.  This pay rate represents mthree’s good faith and reasonable estimate of the base pay for this role at the time of posting and based on the locations listed in the job advertisement. It is anticipated that qualified candidates selected for a placement will receive this pay rate as a starting salary once onsite with the mthree client, however, the ultimate salary offered for this role may be higher or lower and will be set based on a variety of non\-discriminatory factors, including but not limited to, geographic location, skills, and competencies.**
+**The stated salary and benefits package will be received once the training in the mthree Academy has been successfully completed and the candidate starts on\-site with the mthree client. Training durations vary depending on training pathways and will be disclosed during the recruitment process.**
+**Applicants must be currently authorized to work in the United States on a full\-time basis. The Company will not sponsor applicants for work visas.**",Software Development,https://uk.linkedin.com/company/hackajob,https://media.licdn.com/dms/image/v2/D4D0BAQG3u9MOOWLo4w/company-logo_100_100/B4DZxrAcyeJUAY-/0/1771321808742/hackajob_logo?e=2147483647&v=beta&t=Mlu0fay2n8aYfymHoXWtBrazca7WKPJd6dU7v3GFc-M,,,,,,,,,,,
+li-4397172445,linkedin,https://www.linkedin.com/jobs/view/4397172445,,"Software Engineer, Machine Learning",LinkedIn,"Sunnyvale, CA",,fulltime,,,,,,False,associate,Engineering,,accommodations@linkedin.com,"LinkedIn is the world’s largest professional network, built to create economic opportunity for every member of the global workforce. Our products help people make powerful connections, discover exciting opportunities, build necessary skills, and gain valuable insights every day. We’re also committed to providing transformational opportunities for our own employees by investing in their growth. We aspire to create a culture that’s built on trust, care, inclusion, and fun – where everyone can succeed.
+   
+
+  
+
+
+
+
+
+ Join us to transform the way the world works.
+   
+
+  
+
+  
+
+  
+
+
+
+
+**Job Description**
+
+ Hiring Team Description
+   
+
+  
+
+
+
+
+
+ The Auto Eval team is pioneering scalable, high\-fidelity evaluation frameworks for AI systems at LinkedIn. By integrating human annotation with automated evaluation pipelines, the team enables rapid, reliable assessments of AI products across domains like hiring, feed relevance, and trust. Their platform, the Auto\-Eval Playground, empowers product teams to orchestrate evaluations, fine\-tune prompts, and benchmark model performance with minimal overhead.
+   
+
+  
+
+
+
+
+
+ Job Description
+   
+
+  
+
+
+
+
+
+ This role will be based in Sunnyvale, San Francisco, or New York City. At LinkedIn, our approach to flexible work is centered on trust and optimized for culture, connection, clarity, and the evolving needs of our business. The work location of this role is hybrid, meaning it will be performed both from home and from a LinkedIn office on select days, as determined by the business needs of the team.
+   
+
+  
+
+
+
+
+
+ LinkedIn's Machine Learning Engineers are both data/research scientists and software engineers, who develop and implement machine learning models and algorithms. Unlike other companies that separate these roles, our engineers work on projects from ideation to implementation.
+   
+
+  
+
+
+
+
+
+ Responsibilities
+   
+
+  
+
+
+
+
+* Building and deploying relevance models that power our various recommender systems and personalized intent engines
+* Keeping scalability and performance in mind through your design and engineering choices.
+* You will explore novel approaches for machine learning ranking and modeling downstream impact, as well as new ways of creating new product features by leveraging the cutting edge machine learning techniques in Generative AI, NLP.
+* You will work with big data and analyze tracking data to understand member preferences and identify opportunities for taking the products you work on to the next level.
+* You will work directly with partner data science, product, and infrastructure teams to take your ideas from conception to production.
+
+
+**Qualifications**
+
+ Basic Qualifications
+   
+
+  
+
+
+
+
+* Bachelor's degree in Computer Science or related technical field or equivalent technical experience
+* 1\+ years experience with machine learning, data mining, and information retrieval or natural language processing
+* 1\+ year of industry experience in software design, development, and algorithm related solutions.
+* 1\+ years experience in programming languages such as Java, Python, etc.
+
+
+
+ Preferred Qualifications{{:}}
+   
+
+  
+
+
+
+
+* 1\+ years of relevant work experience
+* MS or PhD in Computer Science or related technical discipline
+* Experience developing large scale systems
+* Knowledge of recommendation systems
+* Ability to diagnose technical problems, debug code, and automate routine tasks
+* Analytical approach coupled with solid communication skills and a sense of ownership
+
+
+
+ Suggested Skills
+   
+
+  
+
+
+
+
+* Data Mining
+* Data Coding
+* Machine Learning
+
+
+
+ You will Benefit from our Culture
+   
+
+  
+
+
+
+
+
+ We strongly believe in the well\-being of our employees and their families. That is why we offer generous health and wellness programs and time away for employees of all levels. LinkedIn is committed to fair and equitable compensation practices. The pay range for this role is $114,000 \- $189,000\. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to skill set, depth of experience, certifications, and specific work location. This may be different in other locations due to differences in the cost of labor. The total compensation package for this position may also include annual performance bonus, stock, benefits and/or other applicable incentive compensation plans. For more information, visit https{{:}}//careers.linkedin.com/benefits.
+   
+
+  
+
+  
+
+  
+
+
+
+
+**Additional Information**
+
+**Equal Opportunity Statement**
+
+
+
+
+ We seek candidates with a wide range of perspectives and backgrounds and we are proud to be an equal opportunity employer. LinkedIn considers qualified applicants without regard to race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other legally protected class.
+   
+
+  
+
+
+
+
+
+ LinkedIn is committed to offering an inclusive and accessible experience for all job seekers, including individuals with disabilities. Our goal is to foster an inclusive and accessible workplace where everyone has the opportunity to be successful.
+   
+
+  
+
+
+
+
+
+ If you need a reasonable accommodation to search for a job opening, apply for a position, or participate in the interview process, connect with us at accommodations@linkedin.com and describe the specific accommodation requested for a disability\-related limitation.
+   
+
+  
+
+
+
+
+
+ Reasonable accommodations are modifications or adjustments to the application or hiring process that would enable you to fully participate in that process. Examples of reasonable accommodations include but are not limited to{{:}}
+   
+
+  
+
+
+
+
+* Documents in alternate formats or read aloud to you
+* Having interviews in an accessible location
+* Being accompanied by a service dog
+* Having a sign language interpreter present for the interview
+
+
+
+ A request for an accommodation will be responded to within three business days. However, non\-disability related requests, such as following up on an application, will not receive a response.
+   
+
+  
+
+
+
+
+
+ LinkedIn will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by LinkedIn, or (c) consistent with LinkedIn's legal duty to furnish information.
+   
+
+  
+
+
+
+
+
+**San Francisco Fair Chance Ordinance ​**
+
+
+
+
+ Pursuant to the San Francisco Fair Chance Ordinance, LinkedIn will consider for employment qualified applicants with arrest and conviction records.
+   
+
+  
+
+
+
+
+  
+
+
+**Pay Transparency Policy Statement ​**
+
+
+
+
+ As a federal contractor, LinkedIn follows the Pay Transparency and non\-discrimination provisions described at this link{{:}} https{{:}}//lnkd.in/paytransparency.
+   
+
+  
+
+
+
+
+  
+
+
+**Global Data Privacy Notice for Job Candidates ​**
+
+
+
+
+ Please follow this link to access the document that provides transparency around the way in which LinkedIn handles personal data of employees and job applicants{{:}} https{{:}}//legal.linkedin.com/candidate\-portal.","Technology, Information and Internet",https://www.linkedin.com/company/linkedin,https://media.licdn.com/dms/image/v2/C560BAQHaVYd13rRz3A/company-logo_100_100/company-logo_100_100/0/1638831590218/linkedin_logo?e=2147483647&v=beta&t=_PvUQac1LcQjfzQ33gtxFqjvIxBbtsM9ZqIxLs5QcFI,,,,,,,,,,,
+li-4360087579,linkedin,https://www.linkedin.com/jobs/view/4360087579,,Junior Software Engineer,hackajob,"Dallas, TX",,fulltime,,,,,,False,internship,Engineering and Information Technology,,,"***hackajob** 
+ is collaborating with
+ **mThree** 
+ to connect them with exceptional professionals for this role.*
+**Locations:** 
+ United States \- (Dallas, Houston, Jersey City, New York City, Tampa)
+   
+
+  
+
+**Salary:** 
+ $48,000 \- $66,000 USD
+   
+
+  
+
+**Want to start your career as a Java Developer?**
+ Graduate training, ongoing support, opportunities at leading global employers – the Alumni graduate program gives you everything you need. (And don’t worry, there’s no training bond. No exit fees, no hidden catches).
+   
+
+  
+
+ Here at mthree, we pair great graduates with brilliant global businesses. Our clients include tier one investment banks and other organizations across a range of industries, from insurance to healthcare to travel.
+   
+
+  
+
+ As part of the mthree Alumni program, mthree has an exciting and exclusive partnership with Columbia Univ. School of Engineering. All mthree Alumni are eligible to receive two Executive Education certificates from Columbia Engineering as part of their Academy and industry placement experience at no cost. Further, all participating Alumni will have access to the Columbia Engineering network and ongoing training.
+   
+
+  
+
+**What You’ll Do**
+ As a software developer with mthree, you’ll build complex applications in a global team environment.
+   
+
+  
+
+ You’ll love seeing the impact you make when code you’ve written launches to the people who need it. If you stay on the lookout for new ways to get better results through software development, you’ll become an asset to your team.
+   
+
+  
+
+**How The Alumni Program Works**
+* Apply via this job advert.
+* Complete our assessment process.
+* Get trained at mthree Academy in an online class for 4\-8 weeks with other graduates. Focusing on Java, or other languages depending on which coding languages our clients are looking for at the time.
+* Join a mthree client for 12\-24 months while receiving support and salary increases every 12 months.
+* The vast majority then convert to permanent employees with the client at the end of the program.
+
+
+**What You’ll Learn At The Mthree Academy**
+* How to design, develop, and test a full\-stack application.
+* How to demonstrate professionalism, including communication skills and personal interactions.
+* How to explain industry concepts at a high level.
+* An understanding of monitoring, supporting, and troubleshooting, and how it ties into good development processes.
+
+
+**What You'll Need**
+* Bachelor's degree in computer science or a related major
+* A GPA of 2\.7 or higher. We look for potential, not prestige, but it’s important that you enjoy pushing yourself to pick up new ideas.
+* Experience with OOP (object\-oriented programming).
+* Solid knowledge of software engineering principles (data structures, OOP, design patterns, multithreading).
+* Skills in troubleshooting and debugging.
+* Knowledge of database concepts (SQL, stored procs, schema design).
+* An understanding of the formal SDLC (software development lifecycle).
+* An understanding of test\-driven development.
+* The right to work without needing visa sponsorship.
+
+
+**What You'll Get**
+* In\-depth, interactive training in small classes with graduates like you. Our training is created and delivered by industry experts who know your field inside out.
+* A generous graduate salary.
+* Pay rises every 12 months to reflect your progress.
+* A flexible benefits package.
+* Ongoing training and support.
+* Valuable industry experience. Ultimately, a foot in the door to build your career in an in\-demand niche.
+
+
+**How To Apply**
+* Apply via the form below and tell us a bit about you.
+* Complete the online assessment (we’ll send you a link by email).
+* Complete the interviews with our friendly talent team over phone and video.
+* Lastly, you’ll interview with one or more of our clients.
+
+
+ So you don’t miss out on your dream job, we encourage you to be open to relocating.
+   
+
+  
+
+**At mthree, our values support courageous teammates, needle movers, and learning champions all while striving to support the health and well\-being of all employees.  We take great pride in celebrating the diversity of each individual who contributes to making mthree the company it is today and will be in the future. We value diversity both within mthree and with our partner companies, and we're proud to provide an environment where all our colleagues can flourish. That means promoting a strong culture of equality but, most importantly, inclusion**
+**We are committed to fair, transparent pay, and we strive to provide competitive compensation in addition to a comprehensive benefits package.  The base pay rate for this position is $48,000\- $66,000 USD.  This pay rate represents mthree’s good faith and reasonable estimate of the base pay for this role at the time of posting and based on the locations listed in the job advertisement. It is anticipated that qualified candidates selected for a placement will receive this pay rate as a starting salary once onsite with the mthree client, however, the ultimate salary offered for this role may be higher or lower and will be set based on a variety of non\-discriminatory factors, including but not limited to, geographic location, skills, and competencies.**
+**Applicants must be currently authorized to work in the United States on a full\-time basis. The Company will not sponsor applicants for work visas.**",Software Development,https://uk.linkedin.com/company/hackajob,https://media.licdn.com/dms/image/v2/D4D0BAQG3u9MOOWLo4w/company-logo_100_100/B4DZxrAcyeJUAY-/0/1771321808742/hackajob_logo?e=2147483647&v=beta&t=Mlu0fay2n8aYfymHoXWtBrazca7WKPJd6dU7v3GFc-M,,,,,,,,,,,
